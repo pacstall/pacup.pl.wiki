@@ -1,1 +1,1 @@
-Welcome to the pacup.pl wiki!
+Welcome to the pacup wiki!

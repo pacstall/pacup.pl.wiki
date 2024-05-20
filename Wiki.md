@@ -1,7 +1,7 @@
 ## A word of advice
 
 First go and read [how Pacup
-works](https://github.com/pacstall/pacup.pl#how-does-it-work) to have a general
+works](https://github.com/pacstall/pacup#how-does-it-work) to have a general
 understanding of Pacup. Understanding that isn't necessary to use `repology`
 variable in your pacscripts, but it helps.
 
@@ -112,10 +112,6 @@ back to Pacup.
 When executing `pacup --show-repology <pacscript>` this filter would be absent
 from the `Filters` panel.
 
-##### Screenshot
-
-![screenshot](https://0x0.st/oN2k.png)
-
 #### Status Filter
 
 The status filter is an implicit filter that you don't have to specify in the
@@ -218,11 +214,6 @@ For most of your pacscripts only using the `project` filter would be
 sufficient, but for more complicated pacscripts you would have to delve into
 the advanced filters.
 
-##### Screenshot
-Legend: ![legend](https://0x0.st/oN_i.png)
-
-![screenshot](https://0x0.st/oN_o.png)
-
 ### Advanced Filters
 
 #### Repo Filter
@@ -317,10 +308,6 @@ filtrate.
     │ ╰─────────────────────────────────────────────────────────────────────────────────────────────────────╯ │
     ╰─────────────────────────────────────────────────────────────────────────────────────────────────────────╯
 </details>
-
-##### Screenshot
-
-![screenshot](https://0x0.st/oNLz.png)
 
 #### Obscure Filters
 
